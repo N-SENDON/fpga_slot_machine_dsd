@@ -1,6 +1,6 @@
 # Nexys A7 SystemVerilog prototype
 
-AI-assisted reference prototype for the CPE 487 project; review, modify and validate with your team before submission. Original Verilog is preserved outside this directory.
+Prototype for the CPE 487 project; review, modify and validate with your team before submission. Original Verilog is preserved outside this directory.
 
 ## Vivado
 Create a separate RTL project for Nexys A7-100T (xc7a100tcsg324-1). Add only the eight .sv files in this directory as Design Sources, set slot_top as top, add slot_machine.xdc as the only constraints file, and add sim/slot_tb.sv as Simulation Sources. Do not add the legacy Verilog files (duplicate module names). Run behavioral simulation, synthesis, implementation, review timing and DRCs, then generate bitstream.
